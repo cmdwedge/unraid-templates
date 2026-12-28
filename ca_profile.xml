@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <CommunityApplications>
-  <Profile>Hi, I'm cmdwedge. I run Unraid on an AOOSTAR WTR Max, and I share what I build for my own server in case it is useful for yours.</Profile>
+  <Profile>Hi, I'm Phil. I run Unraid on my AOOSTAR WTR Max (I've got the AMD version), and I share what I build for my own server in case it is useful for yours.</Profile>
   <Icon>https://raw.githubusercontent.com/cmdwedge/aoostar-display/main/unraid-template/icon.png</Icon>
   <WebPage>https://github.com/cmdwedge</WebPage>
 </CommunityApplications>
